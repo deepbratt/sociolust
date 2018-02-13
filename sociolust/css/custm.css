@@ -11,7 +11,7 @@ a:hover{
 	margin-top:70px;margin-bottom:60px;
 }
 .headertp{
-	background:#ff3333;
+	background:linear-gradient(-45deg,#5f2c82,#ca4966);
 	border-bottom:1px solid #cc0033;
 	-webkit-box-shadow: 0px 1px 5px 0px rgba(0,0,0,0.25);
 	-moz-box-shadow: 0px 1px 5px 0px rgba(0,0,0,0.25);
